@@ -1,0 +1,140 @@
+﻿@model List<Student>
+
+@{
+    Layout = null;
+    int x = 10;
+    string name = "Abdallah";
+    Student internalStudent = new Student() { Id = 1, Name = "Abdallah", Age = 27 };
+    List<string> internalNames = ["Abdallah", "Mahmoud", "Abdelbary", "Wahbah"];
+    List<Student> internalStudents = new List<Student>()
+    {
+        new Student() {Id = 2, Name = "Abdallah", Age = 27},
+        new Student() {Id = 3, Name = "Mahmoud", Age = 29},
+        new Student() {Id = 4, Name = "Abdelbary", Age = 22},
+        new Student() {Id = 5, Name = "Wahbah", Age = 35},
+    };
+}
+@{
+    /////////////////////////////////////////// receiving data
+    ///
+    // we receive data from the controller using one of the following ways
+    // 1- ViewData
+    // 2- ViewBag
+    // 3- Model
+    // 4- ViewModel
+    // of course you can write this code in the code block above
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Details</title>
+    <link rel="stylesheet" href = "~/lib/bootstrap/dist/css/bootstrap.css" />
+</head>
+<body>
+    <!-- INTEGER -->
+    <h1>x=@x</h1> <!-- x=10 -->
+    <h1>x=@x+9</h1> <!-- x=10+9 -->
+    <h1>x=@(x+9)</h1> <!-- x=19 -->
+    
+
+
+    <!-- STRING -->
+    <h1>name: @name</h1>
+    <h1>Abdallah@name.cooom</h1> <!-- if no space before "at" and before it is a letter, it will concider it as email -->
+    <h1>name::: @(name.Length)</h1> <!-- name::: 8 -->
+    <h1>name@name.Length</h1> <!-- name@name.Length -->
+
+
+
+    <!-- IF -->
+    @if(x > 100)
+    {
+        <h3>x is greater than 100</h3>
+    }
+    else
+    {
+        <h3>x is Less than 100</h3>
+    }
+
+
+
+    <!-- LOOPING -->
+    <ul>
+        @foreach(var internalName in internalNames)
+        {
+            <li>@internalName</li>
+        }
+    </ul>
+
+
+
+    <!-- render one object -->
+    <h3 class="alert alert-danger">@internalStudent, {{Name = @internalStudent.Name}}</h3>
+
+
+
+    <!-- Example: table of data -->
+    <table class="table table-bordered table-striped table-hover text-center">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+        @if (internalStudents == null || internalStudents.Count == 0)
+        {
+            <tr>
+                <td colspan="3" class="text-center text-muted">No Students</td>
+            </tr>
+        }
+        else
+        {
+            foreach(var std in internalStudents)
+            {
+                <tr>
+                    <td>@std.Id</td>
+                    <td>@std.Name</td>
+                    <td>@std.Age</td>
+                </tr>
+            }
+        }
+    </table>
+
+
+
+    <!-- ViewData -->
+    <!-- ViewData sotores data in objects, so you can't print length of string without casting, or add to number -->
+    <h1>---------- ViewData ----------</h1>
+    <h3>Name=@ViewData["outer_name"], Name=@ViewData["number1"]</h3> 
+    <h3>Length of name = @ViewData["outer_name"].ToString().Length or @(((string)ViewData["outer_name"]).Length)</h3>
+    <h3>Number of addintion:@((int)ViewData["number1"] + 7)</h3>
+    <h3 class="alert alert-danger">@ViewData["std"]</h3>
+
+
+
+    <!-- ViewBag :: uses dot notation instead of square brackets-->
+    <!-- ViewData sotores data in dynamic, so no need for casting -->
+    <h1>---------- ViewBag ----------</h1>
+    <h3>Number: @ViewBag.number99</h3>
+    <h3>Number: @(ViewBag.number99 + 43)</h3>
+    <h3>Name: @ViewBag.name, Count of letters: @ViewBag.name.Length</h3>
+    <h3>Student data: @ViewBag.std99</h3>
+
+    <!-- I can read data sent in ViewData by ViewBag, and the same for data sent by ViewBag -->
+    <h3>@ViewBag.outer_name</h3>
+    <h3>@ViewData["name"]</h3>
+
+
+
+    <!-- using Model -->
+    <h1>---------- Model ----------</h1>
+    @foreach(var std in Model) // Model is data coming from controller in "return View(data)""
+    {
+        <h3>@std</h3>
+    }
+</body>
+</html>

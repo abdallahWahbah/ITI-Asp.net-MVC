@@ -1,0 +1,23 @@
+﻿@model StudentsDepartments
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>DetailsWithModelObject</title>
+</head>
+<body>
+    @foreach (var std in Model.Stds)
+    {
+        <h3>@std</h3>
+    }
+    @foreach (var dept in Model.Depts)
+    {
+        <h3>@dept</h3>
+    }
+</body>
+</html>

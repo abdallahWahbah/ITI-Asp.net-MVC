@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\1-mvc-basics\\controllers\\mytestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|solutionrelative:1-mvc-basics\\controllers\\mytestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\1-mvc-basics\\views\\mytest\\detailswithmodelobject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|solutionrelative:1-mvc-basics\\views\\mytest\\detailswithmodelobject.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\1-mvc-basics\\views\\mytest\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|solutionrelative:1-mvc-basics\\views\\mytest\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DetailsWithModelObject.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Views\\MyTest\\DetailsWithModelObject.cshtml",
+              "RelativeDocumentMoniker": "1-MVC-basics\\Views\\MyTest\\DetailsWithModelObject.cshtml",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Views\\MyTest\\DetailsWithModelObject.cshtml",
+              "RelativeToolTip": "1-MVC-basics\\Views\\MyTest\\DetailsWithModelObject.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T14:57:13.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyTestController.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Controllers\\MyTestController.cs",
+              "RelativeDocumentMoniker": "1-MVC-basics\\Controllers\\MyTestController.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Controllers\\MyTestController.cs",
+              "RelativeToolTip": "1-MVC-basics\\Controllers\\MyTestController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwDoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T11:07:07.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Views\\MyTest\\Details.cshtml",
+              "RelativeDocumentMoniker": "1-MVC-basics\\Views\\MyTest\\Details.cshtml",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Views\\MyTest\\Details.cshtml",
+              "RelativeToolTip": "1-MVC-basics\\Views\\MyTest\\Details.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAIYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T11:14:40.494Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1115,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
