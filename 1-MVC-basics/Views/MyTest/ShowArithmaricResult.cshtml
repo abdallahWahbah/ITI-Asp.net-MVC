@@ -24,11 +24,15 @@
                 <form action="/MyTest/Add" method="get"> <!-- if method is "post", the params "num1", "num2" will not appear in the url (privacy) -->
                     <div class="mb-3">
                         <label class="form-label">Enter first number</label>
-                        <input type="text" name="num1" class="form-control" />
+                        @* <input type="text" name="num1" class="form-control" /> *@
+                        <!-- the following approach (HtmlHelper is not commonly used -->
+                        @Html.TextBox("num1", 10, new {@class="form-control", Type="password"}) <!-- (name, initial value, any html attribute) -->
+                        @* @Html.Password("num1") *@
                     </div>
                     <div class="mb-3">
                         <label class="form-label">Enter second number</label>
-                        <input type="text" name="num2" class="form-control" />
+                        @* <input type="text" name="num2" class="form-control" /> *@
+                        @Html.TextBox("num2", 0, new {@class="form-control"})
                     </div>
                     <button type="submit" class="btn btn-success w-100">Show Add Result</button>
                 </form>
@@ -41,7 +45,7 @@
                 Subtract Numbers
             </div>
             <div class="card-body">
-                <form action="/MyTest/Subtract" method="get">
+                <form action="/MyTest/Subtract" method="post">
                     <div class="mb-3">
                         <label class="form-label">Enter first number</label>
                         <input type="text" name="num1" class="form-control" />

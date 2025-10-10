@@ -28,6 +28,41 @@ namespace _1_MVC_basics.Controllers
         }
 
 
+        // GET MyTest/DifferenctReturns >>> it will consider id=0 if you didn't write "?id=xxx"
+        // GET MyTest/DifferenctReturns?id=1
+        public IActionResult DifferenctReturns(int id) // you must pass "id" as it is
+        {
+            Student std = new Student() { Id = 99, Name = "Alyaa", Age = 88 };
+            if(id == 0)
+            {
+                //return Content("Hello from the <h1>other</h1> side"); // default ContentType is text/plain
+                return new ContentResult
+                {
+                    Content = "Hello from the <h1>other</h1> side",
+                    ContentType = "text/html"
+                };
+            }
+            if (id == 1)
+            {
+                return Json(std);
+            }
+            if(id == 2)
+            {
+                return NotFound(); // HTTP ERROR 404
+            }
+            if(id == 3)
+            {
+                //return Redirect("http://www.google.com");
+                return RedirectPermanent("https://chatgpt.com/"); // it will always redirect to google even if you changed it later cause it saved it in the memory (unless google changed its domain)
+            }
+            if(id == 4)
+            {
+                return File("~/images/1.jpeg", "image/jpeg", "newImageDownloadingName.jpeg"); // params(path, type, file download name) >>> type (text/plain    image/jpeg)
+            }
+            return View();
+        }
+
+
         // GET: MyTest/Details
         public ViewResult Details()
         {
@@ -82,19 +117,36 @@ namespace _1_MVC_basics.Controllers
         }
 
 
-        // GET: MyTest/Add >>>>> if you didn't write (pass in the url) num1 or num2 >>> it will assign 0 to it >>> so we use "? nullish operator" and "?? coalesce operator" to differentiate between null and zero (for logic use)
+        // GET: MyTest/Add >>>>> if you didn't pass in the url "num1" or "num2" >>> it will assign 0 to it >>> so we use "? nullish operator" and "?? coalesce operator" to differentiate between null and zero (for logic use)
         // GET: MyTest/Add?num1=14&num2=16
         public int Add(int? num1, int? num2)
-        {
+        { 
             return (num1 ?? 0) + (num2 ?? 0);
         }
 
 
         // GET: MyTest/Add
         // GET: MyTest/Add?num1=14&num2=16
-        public int subtract(int? num1, int? num2)
+        public int subtract(int? num1, int? num2) 
         {
-            return (num1 ?? 0) - (num2 ?? 0);
+            // model bider action param  (form data, route data, query data)
+            // search in "Form" (if form method is ""post"", you will have access to num1, num2 in the form)
+            // then "route data" (if the form action return data (action="/MyTest/Subtract?num1=90&num2=10")
+            // then "query data" (if form method is ""get"", you will have access to num1, num2 in the form)
+
+
+            // i am coming to this function from "ShowArithmaticResult" view in the form action
+            //return (num1 ?? 0) - (num2 ?? 0);
+
+
+            // passing data from view (form) to controller
+            //int x = int.Parse(Request.Query["num1"]); // if method if "get" we use "Query[]" 
+            //int y = int.Parse(Request.Query["num2"]);
+
+            int x = int.Parse(Request.Form["num1"]); // if method if "get" we use "Form[]" 
+            int y = int.Parse(Request.Form["num2"]);
+
+            return x - y;
         }
     }
 }

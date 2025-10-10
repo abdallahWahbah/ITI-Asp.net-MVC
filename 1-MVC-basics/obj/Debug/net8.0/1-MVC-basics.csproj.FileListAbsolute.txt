@@ -228,3 +228,4 @@ C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\1-MVC-basics\bin\Debug\net8.0\run
 C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\1-MVC-basics\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
 C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\1-MVC-basics\obj\Debug\net8.0\1-MVC-basics.csproj.AssemblyReference.cache
 C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\1-MVC-basics\obj\Debug\net8.0\1-MVC-ba.9151780A.Up2Date
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\1-MVC-basics\obj\Debug\net8.0\1-MVC-basics.sourcelink.json
