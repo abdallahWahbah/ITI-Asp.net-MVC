@@ -1,0 +1,27 @@
+﻿@using Model_Layer
+@model CreateStudentVM
+@{
+    ViewData["Title"] = "Create";
+    // SelectList deptItemsSelct = new SelectList(ViewBag.depts, "DeptId", "DeptName");
+}
+
+<h1>Create Student</h1>
+
+<!----------- using TAG HELPER ------------->
+
+<form asp-action="create" asp-controller="student" method="post">
+
+    <label asp-for="Student.Name">Student Name</label>       <input asp-for="Student.Name" /> <br /> <!-- Model will give input access to properties of Student directly -->
+    <label asp-for="Student.Age">Student Age</label>       <input asp-for="Student.Age" /> <br />
+    @* <select asp-for="DeptId">
+        @foreach (var dept in ViewBag.depts)
+        {
+            <option value="@dept.DeptId">@dept.DeptName</option>
+        }
+    </select> *@
+    <select asp-for="Student.DeptId" asp-items="Model.DepartmentSelectList">
+        <option disabled>Select Department</option>
+    </select>
+    <input type="Submit" value="Add" class="btn btn-danger" />
+
+</form>

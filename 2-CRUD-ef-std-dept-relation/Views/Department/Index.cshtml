@@ -1,0 +1,55 @@
+﻿@using Model_Layer
+@model List<Department>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<table class="table table-bordered table-hover">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Capacity</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if(Model == null || Model.Count == 0)
+        {
+            <tr>
+                <td colspan="4" class="text-center">No Departments found</td>
+            </tr>
+        }
+        else
+        {
+            @foreach(var dept in Model)
+            {
+                <tr>
+                    <td>@dept.DeptId</td>
+                    <td>@dept.DeptName</td>
+                    <td>@dept.Capacity</td>
+                    <td>
+                        @* <a class="btn btn-info" href="/department/details/@dept.DeptId">Details</a> *@
+                        <!-- using TAG HELPER -->
+                        <a class="btn btn-info"  
+                            asp-controller="department"
+                            asp-action="details" 
+                            asp-route-id="@dept.DeptId"
+                        >
+                            Details
+                        </a>
+                        <a class="btn btn-info"
+                            asp-controller="department"
+                            asp-action="edit"
+                            asp-route-id="@dept.DeptId"
+                        >
+                            Edit
+                        </a>
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>

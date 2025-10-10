@@ -1,0 +1,12 @@
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\bin\Debug\net8.0\Model Layer.deps.json
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\bin\Debug\net8.0\Model Layer.dll
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\bin\Debug\net8.0\Model Layer.pdb
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.AssemblyInfoInputs.cache
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.AssemblyInfo.cs
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.csproj.CoreCompileInputs.cache
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.sourcelink.json
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.dll
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\refint\Model Layer.dll
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.pdb
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\ref\Model Layer.dll

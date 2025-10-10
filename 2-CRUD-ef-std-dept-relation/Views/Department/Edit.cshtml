@@ -1,0 +1,15 @@
+﻿@using Model_Layer
+@model Department
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+<form method="post"> <!-- no action, it will reload and pass the data to the url >> receive it in the controller using data binder -->
+    <input type="hidden" asp-for="DeptId" /> <br /> <!-- Model will give input access to properties of Department directly -->
+    <label asp-for="DeptName">Department Name</label>       <input asp-for="DeptName" /> <br />
+    <label asp-for="Capacity">Department Capacity</label>       <input asp-for="Capacity" /> <br />
+
+    <button asp-action="edit" asp-controller="department" class="btn btn-info">Update</button>
+    <button asp-action="delete" asp-controller="department" class="btn btn-danger">Delete</button>
+</form>

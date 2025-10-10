@@ -3,16 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\1-mvc-basics\\controllers\\mytestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|solutionrelative:1-mvc-basics\\controllers\\mytestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\1-mvc-basics\\views\\mytest\\differenctreturns.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|solutionrelative:1-mvc-basics\\views\\mytest\\differenctreturns.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\1-mvc-basics\\views\\mytest\\showarithmaricresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{72A86DC4-2591-485D-B83A-A64635059B05}|1-MVC-basics\\1-MVC-basics.csproj|solutionrelative:1-mvc-basics\\views\\mytest\\showarithmaricresult.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,41 +42,80 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MyTestController.cs",
-              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Controllers\\MyTestController.cs",
-              "RelativeDocumentMoniker": "1-MVC-basics\\Controllers\\MyTestController.cs",
-              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Controllers\\MyTestController.cs",
-              "RelativeToolTip": "1-MVC-basics\\Controllers\\MyTestController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAgwDoAAABdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T13:32:00.257Z",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Department\\Details.cshtml",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Views\\Department\\Details.cshtml",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Department\\Details.cshtml",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Views\\Department\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T15:05:47.117Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DifferenctReturns.cshtml",
-              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Views\\MyTest\\DifferenctReturns.cshtml",
-              "RelativeDocumentMoniker": "1-MVC-basics\\Views\\MyTest\\DifferenctReturns.cshtml",
-              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Views\\MyTest\\DifferenctReturns.cshtml",
-              "RelativeToolTip": "1-MVC-basics\\Views\\MyTest\\DifferenctReturns.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Views\\Student\\Details.cshtml",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-09T13:45:54.436Z",
+              "WhenOpened": "2025-10-10T15:05:44.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T15:03:55.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-10T15:03:58.112Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ShowArithmaricResult.cshtml",
-              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Views\\MyTest\\ShowArithmaricResult.cshtml",
-              "RelativeDocumentMoniker": "1-MVC-basics\\Views\\MyTest\\ShowArithmaricResult.cshtml",
-              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\1-MVC-basics\\Views\\MyTest\\ShowArithmaricResult.cshtml",
-              "RelativeToolTip": "1-MVC-basics\\Views\\MyTest\\ShowArithmaricResult.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-09T13:33:13.457Z",
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:05:44.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T14:05:50.202Z",
               "EditorCaption": ""
             }
           ]

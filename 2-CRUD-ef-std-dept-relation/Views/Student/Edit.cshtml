@@ -1,0 +1,17 @@
+﻿@model CreateStudentVM
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<form method="post"> <!-- no action, it will reload and pass the data to the url >> receive it in the controller using data binder -->
+    <input type="hidden" asp-for="Student.Id" /> <br /> <!-- Model will give input access to properties of Department directly -->
+    <label asp-for="Student.Name">Student Name</label>       <input asp-for="Student.Name" /> <br />
+    <label asp-for="Student.Name">Student Age</label>       <input asp-for="Student.Age" /> <br />
+
+    <select asp-for="Student.DeptId" asp-items="Model.DepartmentSelectList">
+
+    </select>
+    <input type="submit" value="Edit"/>
+</form>

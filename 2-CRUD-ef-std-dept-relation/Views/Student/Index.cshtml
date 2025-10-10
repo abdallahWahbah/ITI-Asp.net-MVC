@@ -1,0 +1,54 @@
+﻿@using Model_Layer
+@model List<Student>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+<table class="table table-bordered table-hover">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Department</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model == null || Model.Count == 0)
+        {
+            <tr>
+                <td colspan="5" class="text-center">No Students found</td>
+            </tr>
+        }
+        else
+        {
+            @foreach (var std in Model)
+            {
+                <tr>
+                    <td>@std.Id</td>
+                    <td>@std.Name</td>
+                    <td>@std.Age</td>
+                    <td>@std.Department.DeptName</td>
+                    <td>
+                        @* <a class="btn btn-info" href="/department/details/@dept.DeptId">Details</a> *@
+                        <!-- using TAG HELPER -->
+                        <a class="btn btn-info"
+                           asp-controller="student"
+                           asp-action="details"
+                           asp-route-id="@std.Id">
+                            Details
+                        </a>
+                        <a class="btn btn-info"
+                           asp-controller="student"
+                           asp-action="edit"
+                           asp-route-id="@std.Id">
+                            Edit
+                        </a>
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>
