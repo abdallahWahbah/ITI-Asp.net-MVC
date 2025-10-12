@@ -10,3 +10,4 @@ C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Mode
 C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\refint\Model Layer.dll
 C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.pdb
 C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\ref\Model Layer.dll
+C:\Users\abdow\OneDrive\Desktop\projects\6-MVC\Model Layer\obj\Debug\net8.0\Model Layer.csproj.AssemblyReference.cache

@@ -1,15 +1,38 @@
 ﻿using _2_CRUD_ef_std_dept_relation.DAL_DataAccessLayer;
+using _2_CRUD_ef_std_dept_relation.Repos;
 using Microsoft.AspNetCore.Mvc;
 using Model_Layer;
 
 namespace _2_CRUD_ef_std_dept_relation.Controllers
 {
+    ////////////////////
+    ///
+
+    ////////////////////////////////////
+    ///Routing
+    // we depend mainly on actions naming convension
+
+    // open "program.cs", "MapControllerRoute()", you find that we pass three params only, controller/action/id
+    // we can add forth one but we use minimal route, so we can pass it in the query and receive it in the action using Request.Form (post is better than get for security)
+    ////////////////////////////////////
+
+
+    // [Route("Hamada")] GET Hamada/... instead of Get Department/...
+    // [Route("Hamada/{action=Index}/{id?:int}")] // Get Hamada/(default action is Index)/(id optional and int)
     public class DepartmentController : Controller
     {
-        ITIDbContext dbContext = new ITIDbContext();
+        IEntityRepo<Department> departmentRepo;
+
+        public DepartmentController(IEntityRepo<Department> _deptReop) // constrcutor injection
+        {
+            departmentRepo = _deptReop;
+        }
+
+
+        //[Route("Hamada")] >>> // GET Department/Hamada instead of Department/Index
         public IActionResult Index() // Conventionally "Index" view is used to list departments
         {
-            List<Department> model = dbContext.Departments.ToList();
+            List<Department> model = departmentRepo.GetAll();
             return View(model);
         }
         [HttpGet]
@@ -20,27 +43,27 @@ namespace _2_CRUD_ef_std_dept_relation.Controllers
         [HttpPost]
         public IActionResult Create(Department dept) // receive Department as param (automatically in form of "Create" view) using data binder
         {
-            dbContext.Departments.Add(dept);
-            dbContext.SaveChanges();
+            departmentRepo.Insert(dept);
+            departmentRepo.Save();
             return RedirectToAction("Index");
         }
 
         // GET /department.Details?id=xxx
-        public IActionResult Details(int? id)
+        public IActionResult Details(int? id) // must be "id" cause it's named in "program.cs" as "id"
         {
             if (id == null) return BadRequest();
 
-            Department model = dbContext.Departments.Find(id); //dbContext.Departments.FirstOrDefault(x => x.DeptId == id);
+            Department model = departmentRepo.Get(id.Value);
 
             if(model == null) return NotFound();
 
             return View(model);
         }
         [HttpGet]
-        public IActionResult Edit(int id)
+        public IActionResult Edit(int? id)
         {
             if (id == null) return BadRequest();
-            Department model = dbContext.Departments.Find(id);
+            Department model = departmentRepo.Get(id.Value);
 
             if (model == null) return NotFound();
             return View(model);
@@ -48,15 +71,15 @@ namespace _2_CRUD_ef_std_dept_relation.Controllers
         [HttpPost]
         public IActionResult Edit(Department dept) // using data binder
         {
-            dbContext.Departments.Update(dept);
-            dbContext.SaveChanges();
+            departmentRepo.Update(dept);
+            departmentRepo.Save();
             return RedirectToAction("Index");
         }
         [HttpPost]
         public IActionResult Delete(Department dept)
         {
-            dbContext.Departments.Remove(dept);
-            dbContext.SaveChanges();
+            departmentRepo.Delete(dept.DeptId);
+            departmentRepo.Save();
             return RedirectToAction("Index");
         }
     }

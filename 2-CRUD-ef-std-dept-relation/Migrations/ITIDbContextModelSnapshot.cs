@@ -33,6 +33,9 @@ namespace _2_CRUD_ef_std_dept_relation.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("bit");
+
                     b.HasKey("DeptId");
 
                     b.ToTable("Departments");
@@ -42,25 +45,29 @@ namespace _2_CRUD_ef_std_dept_relation.Migrations
                         {
                             DeptId = 1,
                             Capacity = 30,
-                            DeptName = "CS"
+                            DeptName = "CS",
+                            IsActive = true
                         },
                         new
                         {
                             DeptId = 2,
                             Capacity = 20,
-                            DeptName = "AI"
+                            DeptName = "AI",
+                            IsActive = true
                         },
                         new
                         {
                             DeptId = 3,
                             Capacity = 40,
-                            DeptName = "ACC"
+                            DeptName = "ACC",
+                            IsActive = true
                         },
                         new
                         {
                             DeptId = 4,
                             Capacity = 17,
-                            DeptName = "VR"
+                            DeptName = "VR",
+                            IsActive = true
                         });
                 });
 
@@ -78,94 +85,20 @@ namespace _2_CRUD_ef_std_dept_relation.Migrations
                     b.Property<int>("DeptId")
                         .HasColumnType("int");
 
-                    b.Property<string>("Name")
+                    b.Property<string>("Email")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
 
                     b.HasKey("Id");
 
                     b.HasIndex("DeptId");
 
                     b.ToTable("Students");
-
-                    b.HasData(
-                        new
-                        {
-                            Id = 10,
-                            Age = 20,
-                            DeptId = 1,
-                            Name = "Abdallah"
-                        },
-                        new
-                        {
-                            Id = 11,
-                            Age = 30,
-                            DeptId = 3,
-                            Name = "Mahmoud"
-                        },
-                        new
-                        {
-                            Id = 12,
-                            Age = 21,
-                            DeptId = 4,
-                            Name = "Abdelbary"
-                        },
-                        new
-                        {
-                            Id = 13,
-                            Age = 45,
-                            DeptId = 2,
-                            Name = "Wahbah"
-                        },
-                        new
-                        {
-                            Id = 14,
-                            Age = 13,
-                            DeptId = 2,
-                            Name = "Mohammed"
-                        },
-                        new
-                        {
-                            Id = 15,
-                            Age = 31,
-                            DeptId = 3,
-                            Name = "Saleh"
-                        },
-                        new
-                        {
-                            Id = 16,
-                            Age = 56,
-                            DeptId = 2,
-                            Name = "sanaa"
-                        },
-                        new
-                        {
-                            Id = 17,
-                            Age = 12,
-                            DeptId = 4,
-                            Name = "Enrahim"
-                        },
-                        new
-                        {
-                            Id = 18,
-                            Age = 16,
-                            DeptId = 3,
-                            Name = "Nada"
-                        },
-                        new
-                        {
-                            Id = 19,
-                            Age = 19,
-                            DeptId = 2,
-                            Name = "Sara"
-                        },
-                        new
-                        {
-                            Id = 20,
-                            Age = 23,
-                            DeptId = 1,
-                            Name = "Alyaa"
-                        });
                 });
 
             modelBuilder.Entity("Model_Layer.Student", b =>

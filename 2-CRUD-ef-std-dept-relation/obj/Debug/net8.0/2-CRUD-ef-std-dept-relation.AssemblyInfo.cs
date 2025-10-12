@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("2-CRUD-ef-std-dept-relation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a2d63da1881f43817b317d3b35b3fded796e7dfd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+87853936b6c8c826f69625d3fd5df84adaf7970b")]
 [assembly: System.Reflection.AssemblyProductAttribute("2-CRUD-ef-std-dept-relation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("2-CRUD-ef-std-dept-relation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

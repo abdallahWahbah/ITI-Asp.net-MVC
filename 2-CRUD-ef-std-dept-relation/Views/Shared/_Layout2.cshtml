@@ -1,0 +1,23 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <div>
+        <!-- to make new layout >>> right click on share, add, new item, razor layout (used in MyLayout view (index, details) -->
+        <h1 class="alert alert-danger">Layout: Common Heading in the layout</h1>
+
+        @RenderBody()
+        <h2 class="alert alert-danger">Layout: Common Footer</h2>
+
+        @RenderSection("sec1", false) <!-- params(name of section, required?) -->
+    </div>
+</body>
+</html>

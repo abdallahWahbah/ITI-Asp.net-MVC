@@ -3,20 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\repos\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\repos\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\dal_dataaccesslayer\\itidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\dal_dataaccesslayer\\itidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-std-dept-relation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\repos\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\repos\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|c:\\users\\abdow\\onedrive\\desktop\\projects\\6-mvc\\2-crud-ef-std-dept-relation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC072835-9525-4D68-9DAB-685489738883}|2-CRUD-ef-std-dept-relation\\2-CRUD-ef-repo-layout-validation.csproj|solutionrelative:2-crud-ef-std-dept-relation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,54 +46,93 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Student\\Edit.cshtml",
-              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Views\\Student\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Student\\Edit.cshtml",
-              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Views\\Student\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-10T15:11:06.898Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "StudentController.cs",
-              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
-              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
-              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
-              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Repos\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Repos\\StudentRepo.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Repos\\StudentRepo.cs",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Repos\\StudentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T15:10:53.73Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Student\\Index.cshtml",
-              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Views\\Student\\Index.cshtml",
-              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Student\\Index.cshtml",
-              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Views\\Student\\Index.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-10T15:10:24.555Z",
+              "WhenOpened": "2025-10-12T14:28:52.924Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Department\\Index.cshtml",
-              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Views\\Department\\Index.cshtml",
-              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Views\\Department\\Index.cshtml",
-              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Views\\Department\\Index.cshtml",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-10T15:10:13.443Z",
+              "Title": "DepartmentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Repos\\DepartmentRepo.cs",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Repos\\DepartmentRepo.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Repos\\DepartmentRepo.cs",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Repos\\DepartmentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T14:30:17.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\appsettings.json",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\appsettings.json",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\appsettings.json",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-12T14:21:26.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITIDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\DAL_DataAccessLayer\\ITIDbContext.cs",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\DAL_DataAccessLayer\\ITIDbContext.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\DAL_DataAccessLayer\\ITIDbContext.cs",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\DAL_DataAccessLayer\\ITIDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAACLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T14:20:37.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Program.cs",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Program.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Program.cs",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T13:31:09.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T14:10:18.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\abdow\\OneDrive\\Desktop\\projects\\6-MVC\\2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "2-CRUD-ef-std-dept-relation\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T13:34:19.146Z",
               "EditorCaption": ""
             }
           ]

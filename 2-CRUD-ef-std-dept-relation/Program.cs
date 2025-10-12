@@ -1,3 +1,8 @@
+using _2_CRUD_ef_std_dept_relation.DAL_DataAccessLayer;
+using _2_CRUD_ef_std_dept_relation.Repos;
+using Microsoft.EntityFrameworkCore;
+using Model_Layer;
+
 namespace _2_CRUD_ef_std_dept_relation
 {
     public class Program
@@ -8,6 +13,16 @@ namespace _2_CRUD_ef_std_dept_relation
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            
+            // dependency injection
+            builder.Services.AddScoped<IEntityRepo<Department>, DepartmentRepo>(); 
+            builder.Services.AddScoped<IEntityRepo<Student>, StudentRepo>();
+            builder.Services.AddScoped<IStudentEmailExist, StudentRepo>();
+            builder.Services.AddDbContext<ITIDbContext>(options => // now you can comment onConfiguration in ITIDbContext
+            {
+                options.UseSqlServer(builder.Configuration.GetConnectionString("con1")); // appsettings.json file
+            });
+
 
             var app = builder.Build();
 
@@ -28,7 +43,7 @@ namespace _2_CRUD_ef_std_dept_relation
 
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id?}");
+                pattern: "{controller=Home}/{action=Index}/{id?}"); // "Home", "Index" are default values >>> "id" is optional
 
             app.Run();
         }
