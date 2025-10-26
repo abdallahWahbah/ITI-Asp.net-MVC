@@ -18,6 +18,7 @@ namespace Model_Layer
         public int Capacity { get; set; }
         public bool IsActive { get; set; } = true; 
         public List<Student> Students { get; set; } = new List<Student>();
+        public List<Course> Courses { get; set; } = new List<Course>();
 
         public override string ToString()
         {

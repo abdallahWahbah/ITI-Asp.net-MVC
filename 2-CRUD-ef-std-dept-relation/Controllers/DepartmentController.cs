@@ -1,5 +1,7 @@
 ﻿using _2_CRUD_ef_std_dept_relation.DAL_DataAccessLayer;
+using _2_CRUD_ef_std_dept_relation.Models.ViewModels;
 using _2_CRUD_ef_std_dept_relation.Repos;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Model_Layer;
 
@@ -21,11 +23,19 @@ namespace _2_CRUD_ef_std_dept_relation.Controllers
     // [Route("Hamada/{action=Index}/{id?:int}")] // Get Hamada/(default action is Index)/(id optional and int)
     public class DepartmentController : Controller
     {
-        IEntityRepo<Department> departmentRepo;
+        //IEntityRepo<Department> departmentRepo;
+        DepartmentRepo departmentRepo;
+        DepartmentCourseRepo departmentCourseRepo;
+        StudentCourseRepo studentCourseRepo;
 
-        public DepartmentController(IEntityRepo<Department> _deptReop) // constrcutor injection
+        // constrcutor injection
+        public DepartmentController(DepartmentRepo _deptReop,
+                                    DepartmentCourseRepo _departmentCourseRepo,
+                                    StudentCourseRepo _studentCourseRepo) 
         {
             departmentRepo = _deptReop;
+            departmentCourseRepo = _departmentCourseRepo;
+            studentCourseRepo = _studentCourseRepo;
         }
 
 
@@ -81,6 +91,45 @@ namespace _2_CRUD_ef_std_dept_relation.Controllers
             departmentRepo.Delete(dept.DeptId);
             departmentRepo.Save();
             return RedirectToAction("Index");
+        }
+        [HttpGet]
+        public IActionResult EditCourses(int id)
+        {
+            var model = departmentCourseRepo.GetDepartmentCourse(id);
+            return View(model);
+        }
+        [HttpPost]
+        public IActionResult EditCourses(PostDepartmentCourseUpdateMV model)
+        {
+            departmentCourseRepo.UpdateDepartmentCourses(model);
+            departmentCourseRepo.Save();
+            return RedirectToAction("index");
+        }
+        [HttpGet]
+        public IActionResult ViewCourses(int id)
+        {
+            var model = departmentCourseRepo.GetDepartmentWithCourses(id);
+            return View(model);
+        }
+        [Authorize(Roles = "Admin")]
+        [HttpGet]
+        public IActionResult UpdateStudentDegrees(int deptId, int crsId)
+        {
+
+            var dept = departmentRepo.GetDepartmentWithStudents(deptId);
+            var course = departmentCourseRepo.GetCourseById(crsId);
+            ViewBag.crs = course;
+            return View(dept);
+        }
+        [HttpPost]
+        public IActionResult UpdateStudentDegrees(int deptId, int crsid, Dictionary<int, int> degree)
+        {
+            foreach(var item in degree)
+            {
+                studentCourseRepo.AddStudentWithDegree(crsid, item.Key, item.Value);
+            }
+            studentCourseRepo.Save();
+            return RedirectToAction("index");
         }
     }
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("2-CRUD-ef-repo-layout-validation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+87853936b6c8c826f69625d3fd5df84adaf7970b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5f256901fbb8b97795fd067f74609b0a5c702d7")]
 [assembly: System.Reflection.AssemblyProductAttribute("2-CRUD-ef-repo-layout-validation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("2-CRUD-ef-repo-layout-validation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

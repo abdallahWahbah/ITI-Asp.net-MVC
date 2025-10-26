@@ -1,0 +1,8 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model IdentityUser
+@{
+    ViewData["Title"] = "UserDetails";
+}
+
+<h1>User Details</h1>
+<h3>email: @Model.Email, id: @Model.Id, Normalized Email: @Model.NormalizedEmail</h3>

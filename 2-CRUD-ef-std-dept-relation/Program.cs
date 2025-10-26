@@ -1,5 +1,6 @@
 using _2_CRUD_ef_std_dept_relation.DAL_DataAccessLayer;
 using _2_CRUD_ef_std_dept_relation.Repos;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Model_Layer;
 
@@ -16,12 +17,33 @@ namespace _2_CRUD_ef_std_dept_relation
             
             // dependency injection
             builder.Services.AddScoped<IEntityRepo<Department>, DepartmentRepo>(); 
+            builder.Services.AddScoped< DepartmentRepo, DepartmentRepo> (); 
             builder.Services.AddScoped<IEntityRepo<Student>, StudentRepo>();
             builder.Services.AddScoped<IStudentEmailExist, StudentRepo>();
-            builder.Services.AddDbContext<ITIDbContext>(options => // now you can comment onConfiguration in ITIDbContext
+            builder.Services.AddScoped<DepartmentCourseRepo>();
+            builder.Services.AddScoped<StudentCourseRepo>();
+            // allow DI for DB // now you can comment onConfiguring in ITIDbContext
+            builder.Services.AddDbContext<ITIDbContext>(options => 
             {
                 options.UseSqlServer(builder.Configuration.GetConnectionString("con1")); // appsettings.json file
             });
+            // allow DI for authentication 
+            builder.Services.AddDbContext<AuthDbContext>(options =>
+            {
+                // add-migration adding_auth_db_context -context AuthDbContext // update-database -context AuthDbContext
+                options.UseSqlServer(builder.Configuration.GetConnectionString("con2"));
+            });
+            // allow DI for UserManager, RoleManager (AccountController, AdminUsersController)
+            builder.Services.AddIdentity<IdentityUser, IdentityRole>(e =>
+            {
+                // you can add more customization >> or neglect it >> AddIdentity<IdentityUser, IdentityRole>()
+                e.Password.RequiredLength = 3;
+                e.Password.RequireLowercase = false;
+                e.Password.RequireUppercase = false;
+                e.Password.RequireNonAlphanumeric = false;
+                e.Password.RequireDigit = false;
+            })
+                            .AddEntityFrameworkStores<AuthDbContext>();
 
 
             var app = builder.Build();
@@ -39,6 +61,7 @@ namespace _2_CRUD_ef_std_dept_relation
 
             app.UseRouting();
 
+            app.UseAuthentication();
             app.UseAuthorization();
 
             app.MapControllerRoute(

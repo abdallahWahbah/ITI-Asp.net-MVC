@@ -47,6 +47,18 @@
                         >
                             Edit
                         </a>
+                        <a class="btn btn-info"
+                           asp-controller="department"
+                           asp-action="EditCourses"
+                           asp-route-id="@dept.DeptId">
+                            Edit Courses
+                        </a>
+                        <a class="btn btn-info"
+                           asp-controller="department"
+                           asp-action="ViewCourses"
+                           asp-route-id="@dept.DeptId">
+                            View Courses
+                        </a>
                     </td>
                 </tr>
             }

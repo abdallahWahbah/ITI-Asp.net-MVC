@@ -1,0 +1,18 @@
+﻿@using Model_Layer
+@model Department
+
+@{
+    ViewData["Title"] = "UpdateStudentDegrees";
+}
+
+<h1>Update Student Degrees in @ViewBag.crs.CrsName</h1>
+<form method="post">
+    <input type="hidden" name="crsid" value="@ViewBag.crs.Id"/>
+    @foreach(var std in Model.Students)
+    {
+        <label>@std.Name</label> <input type="text" name="degree.@std.Id"/>
+        <br />
+    }
+    <input type="submit" value="Update"/>
+</form>
+

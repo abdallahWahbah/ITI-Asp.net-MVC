@@ -14,6 +14,10 @@ namespace _2_CRUD_ef_std_dept_relation.Repos
         {
             return dbContext.Departments.Where(d => d.IsActive == true).ToList(); // only show active (not deleted) departments
         }
+        public Department GetDepartmentWithStudents(int id)
+        {
+            return dbContext.Departments.Include(d => d.Students).FirstOrDefault(d => d.DeptId == id);
+        }
         public Department Get(int id)
         {
             return dbContext.Departments.Find(id);

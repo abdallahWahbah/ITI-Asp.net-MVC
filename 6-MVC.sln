@@ -9,6 +9,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2-CRUD-ef-repo-layout-valid
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Model Layer", "Model Layer\Model Layer.csproj", "{DB04A1E2-4C6D-457D-9031-CE39B4B1FBD4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3-cookie-session-actionFilter-auth", "3-cookie-session-actionFilter-auth\3-cookie-session-actionFilter-auth.csproj", "{A22D3A3A-6A0F-464D-AB6C-5214FBE02428}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AITask", "AITask\AITask.csproj", "{46239380-436B-43C3-8CC5-0FA2F586328C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +31,14 @@ Global
 		{DB04A1E2-4C6D-457D-9031-CE39B4B1FBD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{DB04A1E2-4C6D-457D-9031-CE39B4B1FBD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{DB04A1E2-4C6D-457D-9031-CE39B4B1FBD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A22D3A3A-6A0F-464D-AB6C-5214FBE02428}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A22D3A3A-6A0F-464D-AB6C-5214FBE02428}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A22D3A3A-6A0F-464D-AB6C-5214FBE02428}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A22D3A3A-6A0F-464D-AB6C-5214FBE02428}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46239380-436B-43C3-8CC5-0FA2F586328C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46239380-436B-43C3-8CC5-0FA2F586328C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46239380-436B-43C3-8CC5-0FA2F586328C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46239380-436B-43C3-8CC5-0FA2F586328C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -1,0 +1,23 @@
+﻿@using Model_Layer
+@model Department
+@{
+    ViewData["Title"] = "ViewCourses";
+}
+
+<h1>View Courses of department {@Model.DeptName}</h1>
+
+<ul>
+    @foreach(var course in Model.Courses)
+    {
+        <li>
+            <a 
+                asp-controller="department" 
+                asp-action="UpdateStudentDegrees"
+                asp-route-crsId="@course.Id"
+                asp-route-deptId="@Model.DeptId"
+            >
+                @course.CrsName
+            </a>
+        </li>
+    }
+</ul>

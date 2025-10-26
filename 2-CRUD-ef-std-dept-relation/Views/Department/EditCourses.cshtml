@@ -1,0 +1,29 @@
+﻿@using _2_CRUD_ef_std_dept_relation.Models.ViewModels
+@model GetEditDepartmentCourseVM
+@{
+    ViewData["Title"] = "EditCourses";
+}
+
+<h1>Edit Department (@Model.Department.DeptName) Courses</h1>
+
+<form method="post">
+    <input type="hidden" name ="deptId" value="@Model.Department.DeptId"/>
+
+    <h1>Select courses to remove</h1>
+    <select multiple name="coursesToRemove">
+        @foreach(var item in Model.CoursesExistInDepartment)
+        {
+            <option value="@item.Id">@item.CrsName</option>
+        }
+    </select>
+    <br />
+
+    <h1>Select courses to Add</h1>
+    <select multiple name="coursesToAdd">
+        @foreach (var item in Model.CoursesNotExistInDepartment)
+        {
+            <option value="@item.Id">@item.CrsName</option>
+        }
+    </select>
+    <input type="submit" value="Update" />
+</form>

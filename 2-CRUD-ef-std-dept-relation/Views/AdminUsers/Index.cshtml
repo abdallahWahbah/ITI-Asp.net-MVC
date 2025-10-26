@@ -1,0 +1,41 @@
+﻿@using _2_CRUD_ef_std_dept_relation.Models.ViewModels
+@model IEnumerable<UserVM>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>List All users for "admin only"</h1>
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4 text-primary fw-bold">👤 Users List (Admin Only)</h1>
+
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-4">
+            <table class="table table-hover table-bordered align-middle text-center">
+                <thead class="table-primary">
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Username</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var user in Model)
+                    {
+                        <tr>
+                            <td>@user.Id</td>
+                            <td>@user.UserName</td>
+                            <td>@user.Email</td>
+                            <td>
+                                <a asp-action="UserDetails" asp-route-id="@user.Id" class="btn btn-primary">Details</a>
+                                <a asp-action="ShowUserRoles" asp-route-id="@user.Id" class="btn btn-primary">Roles</a>
+                                <a asp-action="Delete" asp-route-id="@user.Id" class="btn btn-danger">Delete</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

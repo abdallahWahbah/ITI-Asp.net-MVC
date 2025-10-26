@@ -21,6 +21,67 @@ namespace _2_CRUD_ef_std_dept_relation.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("CourseDepartment", b =>
+                {
+                    b.Property<int>("CoursesId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("DepartmentsDeptId")
+                        .HasColumnType("int");
+
+                    b.HasKey("CoursesId", "DepartmentsDeptId");
+
+                    b.HasIndex("DepartmentsDeptId");
+
+                    b.ToTable("CourseDepartment");
+                });
+
+            modelBuilder.Entity("Model_Layer.Course", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("CrsDuration")
+                        .HasColumnType("int");
+
+                    b.Property<string>("CrsName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Courses");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            CrsDuration = 18,
+                            CrsName = "html"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            CrsDuration = 36,
+                            CrsName = "c#"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            CrsDuration = 15,
+                            CrsName = "js"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            CrsDuration = 21,
+                            CrsName = "asp"
+                        });
+                });
+
             modelBuilder.Entity("Model_Layer.Department", b =>
                 {
                     b.Property<int>("DeptId")
@@ -101,6 +162,39 @@ namespace _2_CRUD_ef_std_dept_relation.Migrations
                     b.ToTable("Students");
                 });
 
+            modelBuilder.Entity("Model_Layer.StudentCourse", b =>
+                {
+                    b.Property<int>("StudentId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("CourseId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("degree")
+                        .HasColumnType("int");
+
+                    b.HasKey("StudentId", "CourseId");
+
+                    b.HasIndex("CourseId");
+
+                    b.ToTable("StudentCourses");
+                });
+
+            modelBuilder.Entity("CourseDepartment", b =>
+                {
+                    b.HasOne("Model_Layer.Course", null)
+                        .WithMany()
+                        .HasForeignKey("CoursesId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Model_Layer.Department", null)
+                        .WithMany()
+                        .HasForeignKey("DepartmentsDeptId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+                });
+
             modelBuilder.Entity("Model_Layer.Student", b =>
                 {
                     b.HasOne("Model_Layer.Department", "Department")
@@ -112,9 +206,38 @@ namespace _2_CRUD_ef_std_dept_relation.Migrations
                     b.Navigation("Department");
                 });
 
+            modelBuilder.Entity("Model_Layer.StudentCourse", b =>
+                {
+                    b.HasOne("Model_Layer.Course", "Course")
+                        .WithMany("CourseStudents")
+                        .HasForeignKey("CourseId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Model_Layer.Student", "Student")
+                        .WithMany("StudentCourses")
+                        .HasForeignKey("StudentId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Course");
+
+                    b.Navigation("Student");
+                });
+
+            modelBuilder.Entity("Model_Layer.Course", b =>
+                {
+                    b.Navigation("CourseStudents");
+                });
+
             modelBuilder.Entity("Model_Layer.Department", b =>
                 {
                     b.Navigation("Students");
+                });
+
+            modelBuilder.Entity("Model_Layer.Student", b =>
+                {
+                    b.Navigation("StudentCourses");
                 });
 #pragma warning restore 612, 618
         }
